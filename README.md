@@ -1,6 +1,6 @@
 # 奶龙贝利亚 Codex 宠物
 
-这是一个 Codex 自定义桌面宠物包。宠物素材严格来自本仓库的本地透明 PNG 帧，没有重新生成角色图片。
+这是一个 Codex 自定义桌面宠物包。宠物素材严格来自本仓库的 PNG 帧。
 
 ## 目录
 
@@ -11,7 +11,7 @@ pets/nailong-beliya/            可直接安装的 Codex 宠物包
 qa/                             contact sheet、预览 GIF 和校验结果
 ```
 
-最终可安装文件：
+可安装文件：
 
 ```text
 pets/nailong-beliya/pet.json
@@ -85,4 +85,4 @@ qa/validation.json
 qa/run-summary.json
 ```
 
-当前 `validation.json` 已通过 Codex pet atlas 校验：尺寸正确、透明通道正常、未使用格透明、无透明像素 RGB 残留。
+
