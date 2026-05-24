@@ -1,0 +1,170 @@
+{
+  "name": "nailong_beliya_desktop_pet",
+  "source_video": "未命名.mov",
+  "frame_size": {
+    "width": 256,
+    "height": 256
+  },
+  "format": "transparent_png",
+  "recommended_rendering": "image-rendering: pixelated; transform-origin: bottom center;",
+  "animations": {
+    "idle_nailong": {
+      "dir": "animations/idle_nailong",
+      "frames": [
+        "frame_000.png",
+        "frame_001.png",
+        "frame_002.png",
+        "frame_003.png",
+        "frame_004.png",
+        "frame_005.png",
+        "frame_006.png",
+        "frame_007.png",
+        "frame_008.png",
+        "frame_009.png",
+        "frame_010.png",
+        "frame_011.png"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "transform": {
+      "dir": "animations/transform",
+      "frames": [
+        "frame_012.png",
+        "frame_013.png",
+        "frame_014.png",
+        "frame_015.png",
+        "frame_016.png",
+        "frame_017.png",
+        "frame_018.png",
+        "frame_019.png",
+        "frame_020.png",
+        "frame_021.png",
+        "frame_022.png",
+        "frame_023.png",
+        "frame_024.png",
+        "frame_025.png",
+        "frame_026.png",
+        "frame_027.png"
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "idle_beliya": {
+      "dir": "animations/idle_beliya",
+      "frames": [
+        "frame_028.png",
+        "frame_029.png",
+        "frame_030.png",
+        "frame_031.png",
+        "frame_032.png",
+        "frame_033.png",
+        "frame_034.png",
+        "frame_035.png",
+        "frame_036.png",
+        "frame_037.png",
+        "frame_038.png",
+        "frame_039.png"
+      ],
+      "fps": 8,
+      "loop": true
+    }
+  },
+  "key_forms": [
+    {
+      "index": 0,
+      "name": "00_nailong_front",
+      "file": "key_forms/00_nailong_front.png"
+    },
+    {
+      "index": 3,
+      "name": "01_nailong_blink_turn",
+      "file": "key_forms/01_nailong_blink_turn.png"
+    },
+    {
+      "index": 10,
+      "name": "02_nailong_energy_floor",
+      "file": "key_forms/02_nailong_energy_floor.png"
+    },
+    {
+      "index": 12,
+      "name": "03_red_energy_start",
+      "file": "key_forms/03_red_energy_start.png"
+    },
+    {
+      "index": 13,
+      "name": "04_red_energy_wrap",
+      "file": "key_forms/04_red_energy_wrap.png"
+    },
+    {
+      "index": 14,
+      "name": "05_purple_energy_rise",
+      "file": "key_forms/05_purple_energy_rise.png"
+    },
+    {
+      "index": 16,
+      "name": "06_purple_cocoon",
+      "file": "key_forms/06_purple_cocoon.png"
+    },
+    {
+      "index": 21,
+      "name": "07_shadow_emerge",
+      "file": "key_forms/07_shadow_emerge.png"
+    },
+    {
+      "index": 23,
+      "name": "08_beliya_half_reveal",
+      "file": "key_forms/08_beliya_half_reveal.png"
+    },
+    {
+      "index": 26,
+      "name": "09_beliya_reveal",
+      "file": "key_forms/09_beliya_reveal.png"
+    },
+    {
+      "index": 28,
+      "name": "10_beliya_idle_front",
+      "file": "key_forms/10_beliya_idle_front.png"
+    },
+    {
+      "index": 35,
+      "name": "11_beliya_idle_variant",
+      "file": "key_forms/11_beliya_idle_variant.png"
+    }
+  ],
+  "spritesheets": {
+    "all": {
+      "file": "spritesheets/all_frames_sheet.png",
+      "columns": 8,
+      "rows": 5,
+      "frame_width": 256,
+      "frame_height": 256,
+      "frames": 40
+    },
+    "idle_nailong": {
+      "file": "spritesheets/idle_nailong_sheet.png",
+      "columns": 6,
+      "rows": 2,
+      "frame_width": 256,
+      "frame_height": 256,
+      "frames": 12
+    },
+    "transform": {
+      "file": "spritesheets/transform_sheet.png",
+      "columns": 8,
+      "rows": 2,
+      "frame_width": 256,
+      "frame_height": 256,
+      "frames": 16
+    },
+    "idle_beliya": {
+      "file": "spritesheets/idle_beliya_sheet.png",
+      "columns": 6,
+      "rows": 2,
+      "frame_width": 256,
+      "frame_height": 256,
+      "frames": 12
+    }
+  },
+  "codex_usage_note": "Use manifest.json as the single source of truth. Load PNG sequences for highest quality, or use spritesheets with fixed 256x256 frame cells."
+}

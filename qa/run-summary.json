@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "run_dir": "/Users/yibo/Desktop/nailong_pet",
+  "spritesheet": "/Users/yibo/Desktop/nailong_pet/pets/nailong-beliya/spritesheet.webp",
+  "validation": "/Users/yibo/Desktop/nailong_pet/qa/validation.json",
+  "contact_sheet": "/Users/yibo/Desktop/nailong_pet/qa/contact-sheet.png",
+  "review": null,
+  "previews": "/Users/yibo/Desktop/nailong_pet/qa/previews",
+  "package": "/Users/yibo/Desktop/nailong_pet/pets/nailong-beliya",
+  "visual_qa": "pass",
+  "fixes": [
+    "idle/review use Nailong frames",
+    "all enclosed internal transparent holes are filled before and after scaling"
+  ],
+  "internal_transparent_pixels_checked": 0,
+  "note": "Contact sheet visually inspected; atlas uses only provided Nailong/Beliya transparent frames."
+}
